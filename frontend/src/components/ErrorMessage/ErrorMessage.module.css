@@ -1,0 +1,27 @@
+.wrapper {
+  text-align: center;
+  padding: 2rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #991b1b;
+}
+
+.text {
+  margin: 0 0 1rem 0;
+  font-weight: 500;
+}
+
+.retry {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.retry:hover {
+  background: #b91c1c;
+}
