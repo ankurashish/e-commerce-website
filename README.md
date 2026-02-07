@@ -39,6 +39,37 @@ e-commerce-website/
 - docker-compose.yml
 - README.md
 
+
+e-commerce-website/
+├── backend/
+│   ├── src/
+│   │   ├── index.js
+│   │   ├── app.js
+│   │   ├── config.js
+│   │   ├── store/dataStore.js
+│   │   ├── routes/products.js, cart.js
+│   │   └── middleware/validation.js, 
+│   ├── .env.example
+│   ├── .dockerignore
+│   ├── Dockerfile
+│   └── package.json
+├── frontend/
+│   ├── src/
+│   │   ├── app/layout.js, page.js, globals.css, cart/page.js
+│   │   ├── components/Button, ProductCard, CartItem, Layout, LoadingSpinner, 
+│   │   ├── context/CartContext.js
+│   │   ├── hooks/useProducts.js
+│   │   └── lib/api.js
+│   ├── public/
+│   ├── .env.example
+│   ├── .dockerignore
+│   ├── Dockerfile
+│   └── package.json
+├── docker-compose.yml
+├── .gitignore
+├── README.md
+└── COMMITS.md
+
 ---
 
 ## 🐳 Run with Docker
@@ -89,6 +120,18 @@ This project demonstrates:
 It serves as a base for scalable e-commerce systems.
 
 ---
+
+## Screenshots
+
+### Home Page
+![Home](./screenshots/homepage.png)
+
+### Cart Page
+![Cart](./screenshots/cartpage.png)
+
+### Mobile View
+![Mobile](./screenshots/mobileview.png)
+
 
 ## 👨‍💻 Author
 
