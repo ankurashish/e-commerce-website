@@ -33,42 +33,44 @@ DevOps: Docker + Docker Compose
 
 ## 📁 Project Structure
 
-e-commerce-website/
-- backend/
-- frontend/
-- docker-compose.yml
-- README.md
-
-
+```
 e-commerce-website/
 ├── backend/
 │   ├── src/
 │   │   ├── index.js
 │   │   ├── app.js
 │   │   ├── config.js
-│   │   ├── store/dataStore.js
-│   │   ├── routes/products.js, cart.js
-│   │   └── middleware/validation.js, 
-│   ├── .env.example
-│   ├── .dockerignore
+│   │   ├── store/
+│   │   │   └── dataStore.js
+│   │   ├── routes/
+│   │   │   ├── products.js
+│   │   │   └── cart.js
+│   │   └── middleware/
+│   │       ├── validation.js
+│   │       ├── errorHandler.js
+│   │       └── notFound.js
 │   ├── Dockerfile
 │   └── package.json
+│
 ├── frontend/
 │   ├── src/
-│   │   ├── app/layout.js, page.js, globals.css, cart/page.js
-│   │   ├── components/Button, ProductCard, CartItem, Layout, LoadingSpinner, 
-│   │   ├── context/CartContext.js
-│   │   ├── hooks/useProducts.js
-│   │   └── lib/api.js
-│   ├── public/
-│   ├── .env.example
-│   ├── .dockerignore
+│   │   ├── app/
+│   │   │   ├── layout.js
+│   │   │   ├── page.js
+│   │   │   └── cart/
+│   │   │       └── page.js
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── hooks/
+│   │   └── lib/
 │   ├── Dockerfile
 │   └── package.json
+│
 ├── docker-compose.yml
-├── .gitignore
 ├── README.md
-└── COMMITS.md
+└── screenshots/
+```
+
 
 ---
 
